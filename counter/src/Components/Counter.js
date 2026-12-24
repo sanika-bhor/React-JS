@@ -16,6 +16,7 @@ function Counter() {
           </button>
           <button class="decrement" onClick={() => {
             if(count>0)
+              
             {
               setCount(count - 1)
             }
